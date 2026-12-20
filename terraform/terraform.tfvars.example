@@ -1,0 +1,13 @@
+# Copy this file to terraform.tfvars.local and update with your values
+# terraform.tfvars.local is gitignored for security
+
+aws_region = "ap-southeast-2"
+allowed_ips = [
+  "YOUR_IP_HERE/32"  # Get your IP: curl ifconfig.me
+]
+
+# For production, use CIDR blocks:
+# allowed_ips = [
+#   "203.0.113.0/24",
+#   "198.51.100.0/24"
+# ]
